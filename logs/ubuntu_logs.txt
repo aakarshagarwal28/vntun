@@ -1,0 +1,183 @@
+labuser@milind-software:/mnt/workssd/daemon_test/vntun$ sudo ./bin/vntun
+Established Receive On : 10.127.234.109:9191
+Established Send To    : 10.247.73.65:53
+
+██╗   ██╗███╗   ██╗████████╗██╗   ██╗███╗   ██╗
+██║   ██║████╗  ██║╚══██╔══╝██║   ██║████╗  ██║
+██║   ██║██╔██╗ ██║   ██║   ██║   ██║██╔██╗ ██║
+╚██╗ ██╔╝██║╚██╗██║   ██║   ██║   ██║██║╚██╗██║
+ ╚████╔╝ ██║ ╚████║   ██║   ╚██████╔╝██║ ╚████║
+  ╚═══╝  ╚═╝  ╚═══╝   ╚═╝    ╚═════╝ ╚═╝  ╚═══╝
+Layer 3 Packet Tunnel
+Watching packets travel through Linux
+
+UDP Receive : 10.127.234.109:9191
+UDP Send    : 10.247.73.65:53
+
+TUN Device  : tun0
+Address     : 10.99.0.1
+State       : UP
+
+Listening for packets...
+
+------------------------------------------------------------
+Packet #7
+Direction : TUN -> UDP
+------------------------------------------------------------
+
+IPv4 Header
+  Source      : 10.99.0.1
+  Destination : 10.99.0.2
+  Protocol    : TCP (SSH)
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Raw Packet
+45 10 00 3c a3 09 40 00
+40 06 82 da 0a 63 00 01
+0a 63 00 02 85 4c 00 16
+be d7 11 ce 00 00 00 00
+a0 02 fa f0 5b 4d 00 00
+02 04 05 b4 04 02 08 0a
+
+Encryption
+Input Size : 60 bytes
+Applying XOR...
+
+Encryption Complete
+Encrypted Preview :
+.XEc.L.T.C..B&_CO"TN..T^..S.ATLE
+.V....EAVH@.PJMU...\LESTIF\E
+
+Header
+43 41 44 45 4e 43 45 21
+
+Final Payload
+Header + Encrypted Packet
+Payload Size : 68 bytes
+
+UDP Transport
+Destination : 10.247.73.65:53
+Sending...
+
+Packet Sent
+
+------------------------------------------------------------
+Packet #8
+Direction : TUN -> UDP
+------------------------------------------------------------
+
+IPv4 Header
+  Source      : 10.99.0.1
+  Destination : 10.99.0.2
+  Protocol    : TCP (SSH)
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Raw Packet
+45 10 00 3c a3 0a 40 00
+40 06 82 d9 0a 63 00 01
+0a 63 00 02 85 4c 00 16
+be d7 11 ce 00 00 00 00
+a0 02 fa f0 57 58 00 00
+02 04 05 b4 04 02 08 0a
+
+Encryption
+Input Size : 60 bytes
+Applying XOR...
+
+Encryption Complete
+Encrypted Preview :
+.XEc.O.T.C..B&_CO"TN..T^..S.ATLE
+.V....EAVH@.PJMU....LESTIF\E
+
+Header
+43 41 44 45 4e 43 45 21
+
+Final Payload
+Header + Encrypted Packet
+Payload Size : 68 bytes
+
+UDP Transport
+Destination : 10.247.73.65:53
+Sending...
+
+Packet Sent
+
+------------------------------------------------------------
+Packet #9
+Direction : TUN -> UDP
+------------------------------------------------------------
+
+IPv4 Header
+  Source      : 10.99.0.1
+  Destination : 10.99.0.2
+  Protocol    : TCP (SSH)
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Raw Packet
+45 10 00 3c a3 0b 40 00
+40 06 82 d8 0a 63 00 01
+0a 63 00 02 85 4c 00 16
+be d7 11 ce 00 00 00 00
+a0 02 fa f0 53 57 00 00
+02 04 05 b4 04 02 08 0a
+
+Encryption
+Input Size : 60 bytes
+Applying XOR...
+
+Encryption Complete
+Encrypted Preview :
+.XEc.N.T.C..B&_CO"TN..T^..S.ATLE
+.V....EAVH@.PJMU....LESTIF\E
+
+Header
+43 41 44 45 4e 43 45 21
+
+Final Payload
+Header + Encrypted Packet
+Payload Size : 68 bytes
+
+UDP Transport
+Destination : 10.247.73.65:53
+Sending...
+
+Packet Sent
+
+------------------------------------------------------------
+Packet #10
+Direction : UDP -> TUN
+------------------------------------------------------------
+
+Incoming UDP Datagram
+Source  : 10.247.73.65:53
+Payload : 68 bytes
+
+Header Verification
+Result : VALID
+
+Removing Header...
+
+Decrypting...
+
+IPv4 Header
+  Source      : 10.99.0.2
+  Destination : 10.99.0.1
+  Protocol    : TCP
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Kernel Injection
+write(tun0)
+Packet delivered to Linux networking stack
+
+------------------------------------------------------------
+Packet #11
+Direction : TUN -> UDP
+------------------------------------------------------------

@@ -1,0 +1,168 @@
+debian@debian:~/pers/daemon1/vntun$ sudo ./bin/vntun
+Established Receive On : 10.247.73.65:53
+Established Send To    : 10.127.234.109:9191
+
+██╗   ██╗███╗   ██╗████████╗██╗   ██╗███╗   ██╗
+██║   ██║████╗  ██║╚══██╔══╝██║   ██║████╗  ██║
+██║   ██║██╔██╗ ██║   ██║   ██║   ██║██╔██╗ ██║
+╚██╗ ██╔╝██║╚██╗██║   ██║   ██║   ██║██║╚██╗██║
+ ╚████╔╝ ██║ ╚████║   ██║   ╚██████╔╝██║ ╚████║
+  ╚═══╝  ╚═╝  ╚═══╝   ╚═╝    ╚═════╝ ╚═╝  ╚═══╝
+Layer 3 Packet Tunnel
+Watching packets travel through Linux
+
+UDP Receive : 10.247.73.65:53
+UDP Send    : 10.127.234.109:9191
+
+TUN Device  : tun0
+Address     : 10.99.0.2
+State       : UP
+
+Listening for packets...
+
+------------------------------------------------------------
+Packet #7
+Direction : UDP -> TUN
+------------------------------------------------------------
+
+Incoming UDP Datagram
+Source  : 10.127.234.109:9191
+Payload : 68 bytes
+
+Header Verification
+Result : VALID
+
+Removing Header...
+
+Decrypting...
+
+IPv4 Header
+  Source      : 10.99.0.1
+  Destination : 10.99.0.2
+  Protocol    : TCP (SSH)
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Kernel Injection
+write(tun0)
+Packet delivered to Linux networking stack
+
+------------------------------------------------------------
+Packet #8
+Direction : TUN -> UDP
+------------------------------------------------------------
+
+IPv4 Header
+  Source      : 10.99.0.2
+  Destination : 10.99.0.1
+  Protocol    : TCP
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Raw Packet
+45 00 00 3c 00 00 40 00
+40 06 25 f4 0a 63 00 02
+0a 63 00 01 00 16 85 4c
+84 dd 8e 36 be d7 11 cf
+a0 12 fe 88 c6 2e 00 00
+02 04 05 b4 04 02 08 0a
+
+Encryption
+Input Size : 60 bytes
+Applying XOR...
+
+Encryption Complete
+Encrypted Preview :
+.HEcBE.T.Cv.B&_@O"TMEE.....s..].
+.F...lEAVH@.PJMU{......\IF\H
+
+Header
+43 41 44 45 4e 43 45 21
+
+Final Payload
+Header + Encrypted Packet
+Payload Size : 68 bytes
+
+UDP Transport
+Destination : 10.127.234.109:9191
+Sending...
+
+Packet Sent
+
+------------------------------------------------------------
+Packet #9
+Direction : TUN -> UDP
+------------------------------------------------------------
+
+IPv4 Header
+  Source      : 10.99.0.2
+  Destination : 10.99.0.1
+  Protocol    : TCP
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Raw Packet
+45 00 00 3c 00 00 40 00
+40 06 25 f4 0a 63 00 02
+0a 63 00 01 00 16 85 4c
+84 dd 8e 36 be d7 11 cf
+a0 12 fe 88 c2 44 00 00
+02 04 05 b4 04 02 08 0a
+
+Encryption
+Input Size : 60 bytes
+Applying XOR...
+
+Encryption Complete
+Encrypted Preview :
+.HEcBE.T.Cv.B&_@O"TMEE.....s..].
+.F....EAVH@.PJMU{......\IF\H
+
+Header
+43 41 44 45 4e 43 45 21
+
+Final Payload
+Header + Encrypted Packet
+Payload Size : 68 bytes
+
+UDP Transport
+Destination : 10.127.234.109:9191
+Sending...
+
+Packet Sent
+
+------------------------------------------------------------
+Packet #10
+Direction : UDP -> TUN
+------------------------------------------------------------
+
+Incoming UDP Datagram
+Source  : 10.127.234.109:9191
+Payload : 68 bytes
+
+Header Verification
+Result : VALID
+
+Removing Header...
+
+Decrypting...
+
+IPv4 Header
+  Source      : 10.99.0.1
+  Destination : 10.99.0.2
+  Protocol    : TCP (SSH)
+  TTL         : 64
+  Header Len  : 20 bytes
+  Total Len   : 60 bytes
+
+Kernel Injection
+write(tun0)
+Packet delivered to Linux networking stack
+
+------------------------------------------------------------
+Packet #11
+Direction : TUN -> UDP
+------------------------------------------------------------
